@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import WorkoutView from './components/WorkoutView';
+import WorkoutView from './components/workoutview';
 import { Activity, Scale, Flame, Plus } from 'lucide-react';
 
 export default function App() {

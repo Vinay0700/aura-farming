@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { weeklyPlan } from '../data/workoutPlan';
+import { weeklyPlan } from '../data/workoutplan';
 import { CheckCircle, ChevronDown, ChevronUp } from 'lucide-react';
 
 export default function WorkoutView({ onComplete, onSkip }) {
