@@ -1,72 +1,73 @@
 export const weeklyPlan = {
   0: { 
-    title: "Complete Rest Day", 
-    desc: "Your muscles grow when you rest, not when you lift. Eat protein and hydrate.", 
+    title: "Sunday: Complete Rest", 
+    desc: "Your muscles grow and recover today. Focus on meal prep and hydration.", 
     exercises: [] 
   },
   1: { 
-    title: "Push Day (Chest, Shoulders, Triceps)", 
-    desc: "Heavy pushing to build the chest and widen the shoulders.",
+    title: "Monday: Push Day", 
+    desc: "Chest, Shoulders, Triceps",
     exercises: [
-      { name: "Barbell Bench Press", sets: "4 x 8-10", tips: "Feet flat, slight arch in lower back. Control the bar down to your chest." },
-      { name: "Incline Dumbbell Press", sets: "3 x 10-12", tips: "Set bench to 30 degrees. Squeeze chest at the top, don't just push." },
-      { name: "Cable Crossovers / Pec Deck", sets: "3 x 12-15", tips: "Keep a slight bend in your elbows. Imagine hugging a large tree." },
-      { name: "Dumbbell Shoulder Press", sets: "3 x 10", tips: "Don't let your elbows flare too far back. Keep them slightly tucked." },
-      { name: "Cable Lateral Raises", sets: "4 x 15", tips: "Use light weight. Lead with your elbows to target the side delts." },
-      { name: "Tricep Rope Pushdowns", sets: "3 x 12-15", tips: "Keep elbows glued to your ribs. Pull the rope apart at the bottom." }
+      { name: "Barbell Bench Press", sets: "4 x 8-10", tips: "Plant your feet firmly. Keep a slight, natural arch in your lower back." },
+      { name: "Dumbbell Overhead Press", sets: "3 x 10-12", tips: "Keep your core tight. Don't lean too far back against the bench." },
+      { name: "Incline Dumbbell Flyes", sets: "3 x 12", tips: "Focus on the deep stretch at the bottom. Imagine hugging a large barrel." },
+      { name: "Cable Triceps Pushdowns", sets: "3 x 12-15", tips: "Lock your elbows to your sides. Only your forearms should move." },
+      { name: "Dumbbell Lateral Raises", sets: "4 x 15", tips: "Lead the movement with your elbows to isolate the side shoulders." }
     ]
   },
   2: { 
-    title: "Pull Day (Back & Biceps)", 
-    desc: "Focus on pulling with your elbows to build a wide, thick back.",
+    title: "Tuesday: Pull Day", 
+    desc: "Back, Biceps, Rear Delts",
     exercises: [
-      { name: "Wide Grip Lat Pulldowns", sets: "4 x 8-10", tips: "Pull the bar to your collarbone. Lean back slightly." },
-      { name: "Seated Cable Rows", sets: "3 x 10-12", tips: "Keep your chest up. Squeeze shoulder blades together hard." },
-      { name: "Rope Face Pulls", sets: "3 x 15", tips: "Pull the rope towards your eyes. Great for posture and shoulder health." },
-      { name: "Barbell or EZ-Bar Curls", sets: "3 x 10", tips: "Keep your elbows locked at your sides. No swinging!" },
-      { name: "Dumbbell Hammer Curls", sets: "3 x 12", tips: "Palms facing each other. This builds the thickness of the arm." }
+      { name: "Lat Pulldowns", sets: "4 x 8-10", tips: "Pull the bar down to your upper chest. Don't pull it behind your neck." },
+      { name: "Barbell Bent-Over Rows", sets: "3 x 10", tips: "Keep your back perfectly flat and your core braced tightly." },
+      { name: "Face Pulls (Cable)", sets: "3 x 15", tips: "Pull the rope towards your eyes. Squeeze your upper back hard." },
+      { name: "Barbell Bicep Curls", sets: "3 x 10-12", tips: "Keep your elbows locked in place. Absolutely no swinging!" },
+      { name: "Dumbbell Hammer Curls", sets: "3 x 12", tips: "Hold the dumbbells with your palms facing each other to build arm thickness." }
     ]
   },
   3: { 
-    title: "Leg Day (Quads & Calves)", 
-    desc: "The biggest calorie burner of the week. Push through the burn.",
+    title: "Wednesday: Legs & Core", 
+    desc: "Quads, Hamstrings, Calves, Abs",
     exercises: [
-      { name: "Leg Press or Hack Squat", sets: "4 x 8-10", tips: "Go as deep as your mobility allows. Don't lock knees at the top." },
-      { name: "Dumbbell Romanian Deadlifts", sets: "3 x 10-12", tips: "Push your hips back until you feel a deep stretch in your hamstrings." },
-      { name: "Machine Leg Extensions", sets: "3 x 15", tips: "Hold and squeeze for 1 second at the very top of the movement." },
-      { name: "Seated Leg Curls", sets: "3 x 12", tips: "Control the weight on the way up, don't let it just snap back." },
-      { name: "Standing Calf Raises", sets: "4 x 15-20", tips: "Full stretch at the bottom, tiptoes at the top." }
+      { name: "Barbell Back Squats", sets: "4 x 8-10", tips: "Drive up through your heels. Keep your chest up and proud." },
+      { name: "Leg Press", sets: "3 x 10-12", tips: "Bring your knees deep, but DO NOT lock your knees out at the top." },
+      { name: "Lying Hamstring Curls", sets: "3 x 12", tips: "Keep your hips pressed flat into the bench pad as you curl." },
+      { name: "Standing Calf Raises", sets: "4 x 15-20", tips: "Pause for one second at the very bottom stretch, and one second at the top." },
+      { name: "Forearm Plank", sets: "3 x Failure", tips: "Keep your body in a straight line. Don't hold your breath!" }
     ]
   },
   4: { 
-    title: "Cardio & Core", 
-    desc: "Active recovery and waistline management.",
+    title: "Thursday: Push Day", 
+    desc: "Chest, Shoulders, Triceps",
     exercises: [
-      { name: "Incline Treadmill Walk", sets: "30 Mins", tips: "Incline 10-12%, Speed 3.0. Do not hold the handrails!" },
-      { name: "Cable Crunches", sets: "3 x 15", tips: "Use the rope. Crunch down and blow all your air out." },
-      { name: "Hanging Leg/Knee Raises", sets: "3 x 15", tips: "Don't swing. Use your lower abs to pull your knees up." },
-      { name: "Plank Hold", sets: "3 x 60 sec", tips: "Keep your hips flat and core braced tight." }
+      { name: "Seated Dumbbell Press", sets: "4 x 8-10", tips: "Push straight up, bringing the dumbbells close together at the top." },
+      { name: "Incline Barbell Press", sets: "3 x 10", tips: "Lower the bar to your upper chest, just below your collarbone." },
+      { name: "Chest Dips (or Assisted)", sets: "3 x 10-12", tips: "Lean forward slightly as you dip to target the chest rather than the triceps." },
+      { name: "Overhead Triceps Extensions", sets: "3 x 12", tips: "Keep your elbows pointing straight up towards the ceiling." },
+      { name: "Cable Lateral Raises", sets: "3 x 15", tips: "Keep constant tension. Don't let the weight stack rest at the bottom." }
     ]
   },
   5: { 
-    title: "Upper Body Hypertrophy", 
-    desc: "Mixing push and pull for an incredible upper body pump.",
+    title: "Friday: Pull Day", 
+    desc: "Back, Biceps, Rear Delts",
     exercises: [
-      { name: "Machine Chest Press", sets: "3 x 10-12", tips: "Focus strictly on the chest contraction." },
-      { name: "Assisted Pull-ups", sets: "3 x 10", tips: "Control your body weight. Let your lats do the pulling." },
-      { name: "Dumbbell Lateral Raises", sets: "4 x 15", tips: "Pour the dumbbells slightly like pitchers of water at the top." },
-      { name: "Machine Preacher Curls", sets: "3 x 12", tips: "Full stretch at the bottom, hard squeeze at the top." },
-      { name: "Overhead Tricep Extensions", sets: "3 x 12", tips: "Use a dumbbell or cable. Keep your elbows pointing up." }
+      { name: "Pull-ups (or Assisted)", sets: "4 x 8-10", tips: "Focus on pulling your elbows down to the floor, not just pulling your chin up." },
+      { name: "Seated Cable Rows", sets: "3 x 10-12", tips: "Keep your torso still. Don't use your lower back to pull the weight." },
+      { name: "Straight-Arm Pulldowns", sets: "3 x 12-15", tips: "Keep your arms straight. Feel the sweeping stretch in your lats." },
+      { name: "Incline Dumbbell Curls", sets: "3 x 12", tips: "Let your arms hang straight down to get a massive stretch on the bicep." },
+      { name: "Reverse Pec Deck Machine", sets: "3 x 15", tips: "Keep your shoulders down. Focus entirely on the rear delts." }
     ]
   },
   6: { 
-    title: "Lower Body Pump", 
-    desc: "High volume legs to finish the week strong.",
+    title: "Saturday: Legs & Core", 
+    desc: "Hamstrings, Quads, Calves, Abs",
     exercises: [
-      { name: "Goblet Squats", sets: "3 x 12", tips: "Hold a dumbbell at your chest. Keep your torso perfectly upright." },
-      { name: "Walking Lunges", sets: "3 x 20 steps", tips: "Take long steps to target the glutes, short steps to target quads." },
-      { name: "Lying Hamstring Curls", sets: "3 x 15", tips: "Keep your hips pressed flat into the pad." },
-      { name: "Seated Calf Raises", sets: "4 x 20", tips: "Go slow. Focus on the stretch at the bottom." }
+      { name: "Romanian Deadlifts (RDLs)", sets: "4 x 8-10", tips: "Keep a slight bend in the knees. Push your hips back until you feel a deep hamstring stretch." },
+      { name: "Dumbbell Walking Lunges", sets: "3 x 12 per leg", tips: "Keep your torso upright. Drop your back knee straight down." },
+      { name: "Leg Extensions", sets: "3 x 15", tips: "Hold and squeeze your quads hard for one second at the top of every rep." },
+      { name: "Seated Calf Raises", sets: "4 x 15-20", tips: "This targets the lower calf muscle. Move slowly and deliberately." },
+      { name: "Hanging Leg Raises (or Knee Tucks)", sets: "3 x 15", tips: "Do not swing. Use your core to pull your legs/knees upward." }
     ]
   }
 };
