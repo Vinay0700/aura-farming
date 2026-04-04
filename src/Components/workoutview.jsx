@@ -1,11 +1,22 @@
 import { useState } from 'react';
 import { weeklyPlan } from '../data/workoutplan';
-import { CheckCircle, ChevronDown, ChevronUp } from 'lucide-react';
+import { CheckCircle, Circle, ChevronDown, ChevronUp } from 'lucide-react';
 
 export default function WorkoutView({ onComplete, onSkip }) {
   const today = new Date().getDay();
   const plan = weeklyPlan[today];
   const [activeTip, setActiveTip] = useState(null);
+  
+  // This state tracks which exercises have been checked off
+  const [completedExercises, setCompletedExercises] = useState([]);
+
+  const toggleExercise = (index) => {
+    if (completedExercises.includes(index)) {
+      setCompletedExercises(completedExercises.filter(i => i !== index)); // Uncheck
+    } else {
+      setCompletedExercises([...completedExercises, index]); // Check
+    }
+  };
 
   return (
     <div className="animate-fade">
@@ -30,29 +41,46 @@ export default function WorkoutView({ onComplete, onSkip }) {
              </div>
           )}
 
-          {plan.exercises.map((ex, index) => (
-            <div key={index} className="exercise-row">
-              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-                <span style={{ fontWeight: '600', fontSize: '17px' }}>{ex.name}</span>
-                <span style={{ color: 'var(--text-sub)', fontWeight: '500' }}>{ex.sets}</span>
+          {plan.exercises.map((ex, index) => {
+            const isChecked = completedExercises.includes(index);
+            
+            return (
+            <div key={index} className="exercise-row" style={{ opacity: isChecked ? 0.6 : 1, transition: 'all 0.3s' }}>
+              
+              <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
+                {/* The Checkbox Toggle */}
+                <div onClick={() => toggleExercise(index)} style={{ cursor: 'pointer', color: isChecked ? 'var(--green)' : 'var(--text-sub)', display: 'flex', alignItems: 'center' }}>
+                  {isChecked ? <CheckCircle size={28} /> : <Circle size={28} />}
+                </div>
+                
+                {/* The Exercise Info */}
+                <div style={{ flex: 1 }} onClick={() => toggleExercise(index)}>
+                  <div style={{ fontWeight: '600', fontSize: '17px', textDecoration: isChecked ? 'line-through' : 'none' }}>
+                    {ex.name}
+                  </div>
+                  <div style={{ color: 'var(--text-sub)', fontWeight: '500', fontSize: '14px' }}>
+                    {ex.sets}
+                  </div>
+                </div>
               </div>
+              
               <button 
                 onClick={() => setActiveTip(activeTip === index ? null : index)}
-                style={{ background: 'none', border: 'none', color: 'var(--blue)', padding: '8px 0 0 0', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '4px', fontSize: '14px', fontWeight: '500' }}>
+                style={{ background: 'none', border: 'none', color: 'var(--blue)', padding: '8px 0 0 40px', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '4px', fontSize: '14px', fontWeight: '500' }}>
                 {activeTip === index ? <><ChevronUp size={16}/> Hide Tips</> : <><ChevronDown size={16}/> Show Tips</>}
               </button>
               
               {activeTip === index && (
-                <div className="animate-fade" style={{ background: 'var(--bg-color)', padding: '14px', borderRadius: '10px', marginTop: '12px', fontSize: '14px', color: 'var(--text-main)', lineHeight: '1.4' }}>
+                <div className="animate-fade" style={{ background: 'var(--bg-color)', marginLeft: '40px', padding: '14px', borderRadius: '10px', marginTop: '12px', fontSize: '14px', color: 'var(--text-main)', lineHeight: '1.4' }}>
                   <strong>Focus:</strong> {ex.tips}
                 </div>
               )}
             </div>
-          ))}
+          )})}
         </div>
 
         <button className="btn btn-done" onClick={onComplete} style={{ marginTop: '24px' }}>
-          <CheckCircle size={20} /> Mark as Complete
+          <CheckCircle size={20} /> Mark Day as Complete
         </button>
         <button className="btn btn-skip" onClick={onSkip}>
           Rest / Skip Today
